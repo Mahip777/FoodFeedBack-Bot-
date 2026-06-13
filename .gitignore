@@ -1,0 +1,59 @@
+## .NET build output
+bin/
+obj/
+out/
+
+## User-specific / local config
+.env
+.env.local
+.env.*.local
+appsettings.*.local.json
+secrets.json
+
+## IDE
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Logs and diagnostics
+*.log
+logs/
+
+## NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Test / coverage
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+## Publish
+publish/
+*.pubxml.user
+
+## Rider
+*.sln.iml
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+## Azure / local tooling
+local.settings.json
+.azure/
